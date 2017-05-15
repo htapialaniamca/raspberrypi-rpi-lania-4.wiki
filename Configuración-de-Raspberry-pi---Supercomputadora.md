@@ -3,6 +3,7 @@
 2. Descargar e instalar la herramienta "Etcher" en el siguiente enlace [Etcher](https://etcher.io/) para instalar la imagen del Sistema Operativo en la microSD.
 ### Pasos para instalar Raspbian en microSD con Etcher
 Para instalar el SO en la microSD se debe insertar en el computador.
+
 2.1. Ejecutar Etcher y seleccionar imagen Raspbian a instalar
 ![Seleccionar SO a instalar](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Etcher1.png)
 
@@ -31,6 +32,16 @@ Para cambiar la contraseña se debe abrir la terminal y escribir:
 4.3. ingresar y confirmar la nueva contraseña
 ** la nueva contraseña no se debe parecer a la anterior
 ![Cambio de password en la Raspy](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
-4.4. colocar exit para cierre de sesión
+4.4. colocar "exit" en la terminal para cierre de sesión
+5. Reiniciar raspberry
+### Construir MPI 
+Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
+MPI es un estándar que define la sintaxis y semántica de funciones contenidas en librerías para el paso de mensajes, es diseñada para ser usada en programas que exploten la existencia de múltiples procesadores.
+
+6. Actualizar lista de paquetes en memoria caché
+Escribir "sudo apt-get update", así:
+![Actualización de lista de paquetes ](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update.png)
+Actualización finalizada:
+![Actualización finalizada](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update1.png)
 
 
