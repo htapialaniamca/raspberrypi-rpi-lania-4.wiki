@@ -28,7 +28,7 @@ Para iniciar la Raspy se debe tener los siguientes perifericos:
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
 Para cambiar la contraseña se debe abrir la terminal y escribir:
 
-4.1. passwd
+4.1. **_passwd_**
 
 4.2. colocar la contraseña del usuario pi: raspberry
 
@@ -43,7 +43,7 @@ Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Me
 MPI es un estándar que define la sintaxis y semántica de funciones contenidas en librerías para el paso de mensajes, es diseñada para ser usada en programas que exploten la existencia de múltiples procesadores.
 
 6. Actualizar lista de paquetes en memoria caché
-Escribir "sudo apt-get update", así:
+Escribir **_sudo apt-get update_**, así:
 ![Actualización de lista de paquetes ](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update.png)
 Actualización finalizada:
 ![Actualización finalizada](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update1.png)
