@@ -42,8 +42,7 @@ Para cambiar la contraseña se debe abrir la terminal y escribir:
 Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
 MPI es un estándar que define la sintaxis y semántica de funciones contenidas en librerías para el paso de mensajes, es diseñada para ser usada en programas que exploten la existencia de múltiples procesadores.
 
-6. Actualizar lista de paquetes en memoria caché
-Escribir **_sudo apt-get update_**, así:
+6. Actualizar lista de paquetes en memoria caché. Escribir **_sudo apt-get update_**, así:
 ![Actualización de lista de paquetes ](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update.png)
 Actualización finalizada:
 ![Actualización finalizada](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update1.png)
