@@ -27,9 +27,13 @@ Para iniciar la Raspy se debe tener los siguientes perifericos:
 4. Cambiar contraseña de la Raspy
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
 Para cambiar la contraseña se debe abrir la terminal y escribir:
+
 4.1. passwd
+
 4.2. colocar la contraseña del usuario pi: raspberry
+
 4.3. ingresar y confirmar la nueva contraseña
+
 ** la nueva contraseña no se debe parecer a la anterior
 ![Cambio de password en la Raspy](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 4.4. colocar "exit" en la terminal para cierre de sesión
