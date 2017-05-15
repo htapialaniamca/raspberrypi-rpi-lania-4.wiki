@@ -1,1 +1,5 @@
-Welcome to the raspberrypi-rpi-lania-4 wiki!
+# Pasos para configurar una raspberry pi3
+
+
+
+
