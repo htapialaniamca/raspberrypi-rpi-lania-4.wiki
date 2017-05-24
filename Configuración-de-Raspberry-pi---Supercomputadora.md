@@ -75,22 +75,44 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 * [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html) <br>
 * [User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
 
-8. Se continua con el paso 2.2 " From A Standing Start to Running an MPI Program" <br>
+8. Se descarga el archivo MPICH "1.4.1p1/" de la página: [Descarga de MPICH](http://www.mpich.org/static/downloads/)<br> 
 
-8.1. Se descarga MPICH <br> Imagen de descarga<br> 
-<br> Imagen MPICH <br>
+8.1. Descomprimir el archivo descargado: **_tar xfz mpich2-1.4.1p1.tar.gz_**
+<br>![Descomprimiendo](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi.png)
 
-8.2. Se descomprime el archivo descargado **_tar xfz mpich.tar.gz_**<br>
-<br>Imagen <br>
+8.2. Se crean los directorios necesarios para la instalación del archivo descargado.
+**__sudo mkdir /home/rpimpi/__**
+**_sudo mkdir /home/rpimpi/mpich2_** 
+<br>![Crear archivos de instalación](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi1.png)
 
-8.3. Escoger el directorio de instalación **_mkdir /home/pi/mpich2-install_** y luego **_cd~/mpich2_** <br>
-Imagen <br>
+8.3. Crear un directorio de construcción: **_mkdir /home/pi/mpich_build_**
+<br>![Archivo de construcción](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi2.png)
 
-8.4. Se crea un directorio de compilación **_mkdir /tmp/pi/mpich2_** <br>
-imagen <br>
+8.4. Se configura mpich: **_sudo /home/pi/mpich2/mpich2-1.4.1p1/configure -prefix = /home/rpimpi/mpich2_**
+<br>![Configurando mpich](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi3.png)
+Nota: La configuración puede tardar alrededor de 15 minutos.
+--Instalación finalizada con éxito
+<br>![Instalación finalizada con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi4.png)
 
-8.5. Configurar MPICH, especificando el directorio de instalación y ejecutando el script de configuración en el directorio de origen **_cd /tmp/you/mpich2_**, luego **_/home/pi/libraries/mpich2/configure \-prefix=/home/pi/mpich2 |& tee c.txt_**<br>
-Imagen <br>
-Nota: El archivo de configuración es creado por configure, contiene un registro de las pruebas que se configuran. Es normal que algunas pruebas registradas en config fallen.
+8.5. Se ejecuta la siguiente instrucción para crear los archivos: **_sudo make_** 
+Nota: La configuración puede tardar alrededor de 15 minutos.
+<br>![Sudo make](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi5.png)
+--Instalación finalizada con éxito
+<br>![Sudo make con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi6.png)
 
-8.6. Construcción de MPICH <br>
+8.6 Se instalan los archivos: **_sudo make install_**
+<br>![Sudo make install](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi7.png)
+--Instalación finalizada con éxito
+<br>![Sudo make install con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi8.png)
+
+8.7. Añadir el lugar en donde se alojará la instalación a nuestra ruta: **_export PATH=$PATH:/home/rpimpi/mpich2-install/bin_**
+<br>![Path = path](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi9.png)
+
+8.8. Se comprueba si los archivos se instalaron correctamente: **_which mpicc_** y **_which mpiexec_**
+<br>![Comprobación de instalación](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi10.png)
+
+8.9. Se cambia al directorio de regreso "home" y se crea un lugar para hacer sus pruebas: 
+* cd ~
+* mkdir mpi_testing
+* cd mpi_testing
+<br>![Testing](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi11.png)
