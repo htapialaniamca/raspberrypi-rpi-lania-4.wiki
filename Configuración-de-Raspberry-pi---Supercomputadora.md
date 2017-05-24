@@ -72,7 +72,7 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 <br>Los paquetes que se muestran son armel, se necesita armhf, por lo tanto, se construye el MPI.
 #### Para leer más: 
 * [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
-* [Parallel Processing on the Pi -Bramble-](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>
+* [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html) <br>
 * [User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
 
 8. Se continua con el paso 2.2 " From A Standing Start to Running an MPI Program" <br>
