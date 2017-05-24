@@ -27,46 +27,45 @@ Para iniciar la Raspi se debe tener los siguientes perifericos:
 4. Cambiar contraseña de la Raspi
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
 #### Cambio de contraseña:
-Para cambiar la contraseña se debe abrir la terminal y escribir: <br>
 
-4.1. **_passwd_** <br>
+4.1. abrir la terminal y escribir: **_passwd_** <br>
 
 4.2. colocar la contraseña del usuario pi: raspberry <br>
 
 4.3. ingresar y confirmar la nueva contraseña <br>
-** la nueva contraseña no se debe parecer a la anterior <br>
+Nota: la nueva contraseña no se debe parecer a la anterior <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 
 4.4. colocar "exit" en la terminal para cierre de sesión <br>
-### Cambio de usuario:
+#### Cambio de nombre de la Raspi:
 
-4.5. escribir **_sudo nano /etc/hosts_** y se da CTRL+x para confirmar
+4.5. escribir **_sudo nano /etc/hosts_** y luego: CTRL+x para confirmar
 <br> ![Cambio de usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario1.png)
 
-4.6. Modificamos el archivo hostname **_sudo nano /etc/hostname_**, con esto se confirma y se cambia el nombre de usuario
+4.6. Modificamos el archivo hostname: **_sudo nano /etc/hostname_**, con esto se confirma y se cambia el nombre de usuario
 <br> ![Cambiar usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario2.png) <br>
 
 4.7. Para finalizar se deben hacer efectivos los cambios con las siguientes líneas de código:<br>
 * **_sudo /etc/init.d/hostname.sh_**
 * **_sudo reboot_**
-<br> Imagen<br>
+<br>![Cambio de nombre](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario.png) <br>
 5. Reiniciar raspberry <br>
 ### Construir MPI 
-<br>Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
+Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
 MPI es un estándar que define la sintaxis y semántica de funciones contenidas en librerías para el paso de mensajes, es diseñada para ser usada en programas que exploten la existencia de múltiples procesadores.
 
-6. Actualizar lista de paquetes en memoria caché. Escribir **_sudo apt-get update_**, así:
+6. Actualizar lista de paquetes en memoria caché. <br>Escribir **_sudo apt-get update_**, así:
 ![Actualización de lista de paquetes ](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update.png)
 <br>Actualización finalizada:
 ![Actualización finalizada](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update1.png)
 Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para ver los últimos cambios.
-
+### Fortran
 7. Instalamos Fortran **_sudo apt-get install gfortran_**<br>
 7.1. Instalación de Fortran <br>
-<br> ![Fortran 1](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran1.png)<br>
+![Fortran 1](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran1.png)<br>
 7.2. Pregunta de decisión <br>
-<br> ![Fortran 2](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran2.png). Instalación finalizada <br>
-<br> ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
+![Fortran 2](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran2.png). Instalación finalizada <br>
+![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Nota: Los paquetes que se muestran son armel y necesitamos armhf. Se construye, entonces el MPI.
 <br>Para leer más: [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>[User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
