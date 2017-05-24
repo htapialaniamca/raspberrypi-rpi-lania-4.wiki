@@ -70,7 +70,7 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 7.2. Instalación finalizada <br>
 ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Los paquetes que se muestran son armel, se necesita armhf, por lo tanto, se construye el MPI.
-<br>#### Para leer más: 
+#### Para leer más: 
 * [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 * [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>
 * [User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
