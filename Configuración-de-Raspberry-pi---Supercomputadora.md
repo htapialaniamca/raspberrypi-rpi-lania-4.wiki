@@ -26,7 +26,7 @@ Para iniciar la Raspi se debe tener los siguientes perifericos:
 
 4. Cambiar contraseña de la Raspi
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
-<br> ### Cambio de contraseña:
+### Cambio de contraseña:
 Para cambiar la contraseña se debe abrir la terminal y escribir: <br>
 
 4.1. **_passwd_** <br>
@@ -38,7 +38,7 @@ Para cambiar la contraseña se debe abrir la terminal y escribir: <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 
 4.4. colocar "exit" en la terminal para cierre de sesión <br>
-<br><br> ### Cambio de usuario:
+### Cambio de usuario:
 
 4.5. escribir **_sudo nano /etc/hosts_** y se da CTRL+x para confirmar
 <br> ![Cambio de usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario1.png)
@@ -63,11 +63,10 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 
 7. Instalamos Fortran **_sudo apt-get install gfortran_**<br>
 7.1. Instalación de Fortran <br>
-<br> Fortran1 br>
+<br> ![Fortran 1](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran1.png)<br>
 7.2. Pregunta de decisión <br>
-<br> Fortran2 br>
-7.3. Instalación finalizada <br>
-<br> Fortran3 br>
+<br> ![Fortran 2](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran2.png). Instalación finalizada <br>
+<br> ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Nota: Los paquetes que se muestran son armel y necesitamos armhf. Se construye, entonces el MPI.
 <br>Para leer más: [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>[User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
