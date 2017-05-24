@@ -122,4 +122,23 @@ Nota: La configuración puede tardar alrededor de 15 minutos.
 <br>![Testing](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi11.png)
 
 #### Probar el funcionamiento de MPI
-9. Probar la ejecución con 1 solo nodo: mpiexec -f machinefile -n <number> nombre de host
+9. Crear el archivo machinefile en la carpeta de testing, se puede hacer manualmente.
+
+9.1. Se ejecuta: **_mpiexec -f -n 1 machinefile hostname_** dando como resultado el nombre de la Raspi
+<br>![Machinefile](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi_2.png)
+Nota: Para ejecutar la instrucción anterior se debe realizar primero el Testing del punto 8.9
+
+9.2. Se obtiene la dirección IP de la Raspi: **_ifconfig_**
+<br>![Ip de la Raspi](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/ipconfig.png)
+
+9.3. Se edita el archivo manualmente colocando la ip de la Raspi
+
+9.4. Se prueba MPI en su Pi para calcular Pi:
+* cd/home/pi/mpi_testing
+* mpiexec -f -n machinefile 2 ~/mpich_build/ejemplos/cpi
+<br>El resultado debe ser: 
+<br>Proceso 0 de 2 está en raspberrypi(nombre de Raspi)
+<br>Proceso 1 de 2 está en raspberrypi(nombre de Raspi) 
+<br>pi es aproximadamente 3.1415926544231318, es un error ,0000000008333387
+
+<br>![Calculando pi](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi_3.png)
