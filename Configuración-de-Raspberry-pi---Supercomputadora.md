@@ -49,6 +49,7 @@ Nota: la nueva contraseña no se debe parecer a la anterior <br>
 * **_sudo /etc/init.d/hostname.sh_**
 * **_sudo reboot_**
 <br>![Cambio de nombre](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario.png) <br>
+
 5. Reiniciar raspberry <br>
 ### Construir MPI 
 Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
@@ -59,11 +60,14 @@ MPI es un estándar que define la sintaxis y semántica de funciones contenidas 
 <br>Actualización finalizada:
 ![Actualización finalizada](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Raspy%20-%20update1.png)
 Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para ver los últimos cambios.
+
 ### Fortran
 7. Instalación de Fortran con el comando **_sudo apt-get install gfortran_** <br>
 ![Fortran 1](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran1.png)<br>
+
 7.1. Pregunta de decisión: se confirma con "y" <br>
-![Fortran 2](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran2.png). 
+![Fortran 2](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran2.png)
+
 7.2. Instalación finalizada <br>
 ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Los paquetes que se muestran son armel, se necesita armhf, por lo tanto, se construye el MPI.
@@ -71,16 +75,23 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 * [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 * [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>
 * [User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
+
 8. Se continua con el paso 2.2 " From A Standing Start to Running an MPI Program" <br>
+
 8.1. Se descarga MPICH <br> Imagen de descarga<br> 
 <br> Imagen MPICH <br>
+
 8.2. Se descomprime el archivo descargado **_tar xfz mpich.tar.gz_**<br>
 <br>Imagen <br>
+
 8.3. Escoger el directorio de instalación **_mkdir /home/pi/mpich2-install_** y luego **_cd~/mpich2_** <br>
 Imagen <br>
+
 8.4. Se crea un directorio de compilación **_mkdir /tmp/pi/mpich2_** <br>
 imagen <br>
+
 8.5. Configurar MPICH, especificando el directorio de instalación y ejecutando el script de configuración en el directorio de origen **_cd /tmp/you/mpich2_**, luego **_/home/pi/libraries/mpich2/configure \-prefix=/home/pi/mpich2 |& tee c.txt_**<br>
 Imagen <br>
 Nota: El archivo de configuración es creado por configure, contiene un registro de las pruebas que se configuran. Es normal que algunas pruebas registradas en config fallen.
+
 8.6. Construcción de MPICH <br>
