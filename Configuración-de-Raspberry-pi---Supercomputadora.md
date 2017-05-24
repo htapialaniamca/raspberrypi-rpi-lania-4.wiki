@@ -28,21 +28,28 @@ Para iniciar la Raspi se debe tener los siguientes perifericos:
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
 <br> ### Cambio de contraseña:
 Para cambiar la contraseña se debe abrir la terminal y escribir: <br>
+
 4.1. **_passwd_** <br>
+
 4.2. colocar la contraseña del usuario pi: raspberry <br>
+
 4.3. ingresar y confirmar la nueva contraseña <br>
 ** la nueva contraseña no se debe parecer a la anterior <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
+
 4.4. colocar "exit" en la terminal para cierre de sesión <br>
 <br><br> ### Cambio de usuario:
+
 4.5. escribir **_sudo nano /etc/hosts_** y se da CTRL+x para confirmar
 <br> ![Cambio de usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario1.png)
+
 4.6. Modificamos el archivo hostname **_sudo nano /etc/hostname_**, con esto se confirma y se cambia el nombre de usuario
-<br>  <br>
+<br> ![Cambiar usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario2.png) <br>
+
 4.7. Para finalizar se deben hacer efectivos los cambios con las siguientes líneas de código:<br>
 * **_sudo /etc/init.d/hostname.sh_**
 * **_sudo reboot_**
-
+<br> Imagen<br>
 5. Reiniciar raspberry <br>
 ### Construir MPI 
 <br>Para que se pueda ejecutar código en múltiples nodos se debe construir MPI (Message Passing Interface). 
