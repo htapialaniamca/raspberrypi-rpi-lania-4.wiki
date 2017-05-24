@@ -2,8 +2,7 @@
 1. Descargar la imagen del Sistema Operativo (SO) "Raspbian jessi with pixel" en el siguiente enlace [Download Raspbian](https://www.raspberrypi.org/downloads/raspbian/).
 2. Descargar e instalar la herramienta "Etcher" en el siguiente enlace [Etcher](https://etcher.io/) para instalar la imagen del Sistema Operativo en la microSD.
 ### Pasos para instalar Raspbian en microSD con Etcher
-Para instalar el SO en la microSD se debe insertar en el computador.
-
+Para instalar el SO en la microSD se debe insertar en el computador.<br>
 2.1. Ejecutar Etcher y seleccionar imagen Raspbian a instalar
 ![Seleccionar SO a instalar](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Etcher1.png)
 
