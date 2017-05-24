@@ -32,7 +32,7 @@ Por defecto trae el usuario:pi y la contraseña: "raspberry".
 
 4.2. colocar la contraseña del usuario pi: raspberry <br>
 
-4.3. ingresar y confirmar la nueva contraseña <br>. La nueva contraseña no se debe parecer a la anterior <br>
+4.3. ingresar y confirmar la nueva contraseña. La nueva contraseña no se debe parecer a la anterior <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 
 4.4. colocar "exit" en la terminal para cierre de sesión <br>
@@ -80,9 +80,9 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 8.1. Descomprimir el archivo descargado: **_tar xfz mpich2-1.4.1p1.tar.gz_**
 <br>![Descomprimiendo](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi.png)
 
-8.2. Se crean los directorios necesarios para la instalación del archivo descargado.
-**__sudo mkdir /home/rpimpi/__**
-**_sudo mkdir /home/rpimpi/mpich2_** 
+8.2. Se crean los directorios necesarios para la instalación del archivo descargado:
+* **__sudo mkdir /home/rpimpi/__** 
+* **_sudo mkdir /home/rpimpi/mpich2_** 
 <br>![Crear archivos de instalación](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi1.png)
 
 8.3. Crear un directorio de construcción: **_mkdir /home/pi/mpich_build_**
@@ -91,18 +91,21 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 8.4. Se configura mpich: **_sudo /home/pi/mpich2/mpich2-1.4.1p1/configure -prefix = /home/rpimpi/mpich2_**
 <br>![Configurando mpich](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi3.png)
 Nota: La configuración puede tardar alrededor de 15 minutos.
---Instalación finalizada con éxito
+
+<br>--Instalación finalizada con éxito
 <br>![Instalación finalizada con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi4.png)
 
 8.5. Se ejecuta la siguiente instrucción para crear los archivos: **_sudo make_** 
-Nota: La configuración puede tardar alrededor de 15 minutos.
+<br>Nota: La configuración puede tardar alrededor de 15 minutos.
 <br>![Sudo make](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi5.png)
---Instalación finalizada con éxito
+
+<br>--Instalación finalizada con éxito
 <br>![Sudo make con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi6.png)
 
 8.6 Se instalan los archivos: **_sudo make install_**
 <br>![Sudo make install](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi7.png)
---Instalación finalizada con éxito
+
+<br>--Instalación finalizada con éxito
 <br>![Sudo make install con éxito](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi8.png)
 
 8.7. Añadir el lugar en donde se alojará la instalación a nuestra ruta: **_export PATH=$PATH:/home/rpimpi/mpich2-install/bin_**
