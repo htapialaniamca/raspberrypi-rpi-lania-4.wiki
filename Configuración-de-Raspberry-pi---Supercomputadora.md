@@ -120,3 +120,6 @@ Nota: La configuración puede tardar alrededor de 15 minutos.
 * mkdir mpi_testing
 * cd mpi_testing
 <br>![Testing](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/mpi11.png)
+
+#### Probar el funcionamiento de MPI
+9. Probar la ejecución con 1 solo nodo: mpiexec -f machinefile -n <number> nombre de host
