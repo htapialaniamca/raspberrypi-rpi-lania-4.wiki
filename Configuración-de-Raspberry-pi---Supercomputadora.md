@@ -26,7 +26,7 @@ Para iniciar la Raspi se debe tener los siguientes perifericos:
 
 4. Cambiar contraseña de la Raspi
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
-### Cambio de contraseña:
+#### Cambio de contraseña:
 Para cambiar la contraseña se debe abrir la terminal y escribir: <br>
 
 4.1. **_passwd_** <br>
