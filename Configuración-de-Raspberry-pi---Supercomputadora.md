@@ -32,8 +32,7 @@ Por defecto trae el usuario:pi y la contraseña: "raspberry".
 
 4.2. colocar la contraseña del usuario pi: raspberry <br>
 
-4.3. ingresar y confirmar la nueva contraseña <br>
-Nota: la nueva contraseña no se debe parecer a la anterior <br>
+4.3. ingresar y confirmar la nueva contraseña <br>. La nueva contraseña no se debe parecer a la anterior <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 
 4.4. colocar "exit" en la terminal para cierre de sesión <br>
@@ -71,7 +70,7 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 7.2. Instalación finalizada <br>
 ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Los paquetes que se muestran son armel, se necesita armhf, por lo tanto, se construye el MPI.
-<br>##### Para leer más: 
+<br>#### Para leer más: 
 * [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 * [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html<br>[MPICH](http://www.mpich.org/) <br>
 * [User's guides](http://www.mpich.org/static/downloads/3.2/mpich-3.2-installguide.pdf)<br>
