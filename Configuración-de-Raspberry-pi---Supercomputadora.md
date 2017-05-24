@@ -133,7 +133,7 @@ Nota: Para ejecutar la instrucción anterior se debe realizar primero el Testing
 
 9.3. Se edita el archivo manualmente colocando la ip de la Raspi
 
-9.4. Se prueba MPI en su Pi para calcular Pi:
+9.4. Se prueba MPI en su Pi para calcular el resultado del número Pi:
 * cd/home/pi/mpi_testing
 * mpiexec -f -n machinefile 2 ~/mpich_build/ejemplos/cpi
 <br>El resultado debe ser: 
