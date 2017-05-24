@@ -28,17 +28,17 @@ Para iniciar la Raspi se debe tener los siguientes perifericos:
 Por defecto trae el usuario:pi y la contraseña: "raspberry".
 #### Cambio de contraseña:
 
-4.1. abrir la terminal y escribir: **_passwd_** <br>
+4.1. Abrir la terminal y escribir: **_passwd_** <br>
 
-4.2. colocar la contraseña del usuario pi: raspberry <br>
+4.2. Colocar la contraseña del usuario pi: raspberry <br>
 
-4.3. ingresar y confirmar la nueva contraseña. La nueva contraseña no se debe parecer a la anterior <br>
+4.3. Ingresar y confirmar la nueva contraseña. La nueva contraseña no se debe parecer a la anterior <br>
 ![Cambio de password en la Raspi](https://raw.githubusercontent.com/htapialaniamca/raspberrypi-rpi-lania-4/master/Raspy%20-%20pass.png)
 
-4.4. colocar "exit" en la terminal para cierre de sesión <br>
-#### Cambio de nombre de la Raspi:
+4.4. Colocar "exit" en la terminal para cierre de sesión <br>
 
-4.5. escribir **_sudo nano /etc/hosts_** y luego: CTRL+x para confirmar
+#### Cambio de nombre de la Raspi:
+4.5. Escribir **_sudo nano /etc/hosts_** y luego: CTRL+x para confirmar
 <br> ![Cambio de usuario](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/CambioUsuario1.png)
 
 4.6. Modificamos el archivo hostname: **_sudo nano /etc/hostname_**, con esto se confirma y se cambia el nombre de usuario
@@ -70,6 +70,7 @@ Nota: el comando "sudo apt-get update" se debe realizar iniciando la raspi para 
 7.2. Instalación finalizada <br>
 ![Fortran 3](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Fortran3.png)<br>
 <br>Los paquetes que se muestran son armel, se necesita armhf, por lo tanto, se construye el MPI.
+
 #### Para leer más: 
 * [Cluster e programmazione in parallelo con MPI e Raspberry Pi](http://www.meccanismocomplesso.org/cluster-e-programmazione-in-parallelo-con-mpi-e-raspberry-pi/) <br>
 * [Parallel Processing on the Pi (Bramble)](http://westcoastlabs.blogspot.mx/2012/06/parallel-processing-on-pi-bramble.html) <br>
