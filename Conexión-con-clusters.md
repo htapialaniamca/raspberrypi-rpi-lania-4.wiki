@@ -4,5 +4,5 @@ A continuación se muestra como conectar las raspberry para la ejecución de una
 
 ### Nos conectamos a la raspberry para utilizar las consola de python 
 
-(https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/f1.png)
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/f1.png]]
 
