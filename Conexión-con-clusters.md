@@ -1,3 +1,3 @@
-Algo
 
-![text](/home/manjaro/Pictures/f1.png)
+
+![Nos conectamos a la raspberry para utilizar las consola de python](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/f1.png)
