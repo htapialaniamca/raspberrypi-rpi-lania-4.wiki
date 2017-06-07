@@ -1,6 +1,6 @@
 ## 1.- Nos conectamos a la raspberry para utilizar las consola de python
 
-![](/home/manjaro/Pictures/f1.png)
+[[/home/manjaro/Pictures/f1.png]]
 
 ## 2.- Salimos de la consola para crear la carpeta “comades” en el directorio raíz.
 
