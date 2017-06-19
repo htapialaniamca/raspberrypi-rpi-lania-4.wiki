@@ -23,8 +23,7 @@ Para conectarse de manera remota se utiliza el programa VNC, se puede descargar 
 ### La misma instrucción se repite para cada nodo cambiando el nombre del host
 [[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi5.png]]
 
-### Si se tiene problemas con la llave, se ejecuta el siguiente comando para borrar las llaves anteriores en ese nodo,
-y se procede a ejecutar una vez más el comando para copiar
+### Si se tiene problemas con la llave, se ejecuta el siguiente comando para borrar las llaves anteriores en ese nodo, y se procede a ejecutar una vez más el comando para copiar
 [[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi6.png]]
 
 ### Se comprueba el acceso a cada uno de los nodos con la siguiente instrucción
