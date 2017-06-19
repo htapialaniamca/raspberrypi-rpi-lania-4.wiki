@@ -12,7 +12,7 @@ Para conectarse de manera remota se utiliza el programa VNC, se puede descargar 
 ![Putty](https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/Putty.jpg)
 
 ### Se genera la llave para el nodo con la siguiente instrucción
-[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi1.png]]
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rp1.png]]
 
 ### Para acceder al archivo que contiene la llave usamos
 [[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi2.png]]
@@ -31,13 +31,13 @@ y se procede a ejecutar una vez más el comando para copiar
 [[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi7.png]]
 
 ### Modificamos el archivo primero.py para que puede ejecutarse al mismo tiempo con todos los nodos
-[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi10.png]]
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi10.bmp]]
 
 ### Modificamos el archivo machinfile añadiendo el nombre de los nodos
-[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi11.png]]
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi11.bmp]]
 
 ### Se crea el archivo segundo.py quedando de la siguiente manera
-[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi12.png]]
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi12.bmp]]
 
 ### Al final deben de quedar los archivos primero.py, segundo.py, machinefile, machinefile4 y led.py en el mismo directorio
-[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi13.png]]
+[[https://github.com/htapialaniamca/raspberrypi-rpi-lania-4/blob/master/rpi13.bmp]]
