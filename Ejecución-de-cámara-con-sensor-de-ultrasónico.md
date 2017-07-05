@@ -1,8 +1,6 @@
-# El siguiente código toma una fotografía cuando el sensor ultrasónico detecta un objeto a menos de 2 cm
+### El siguiente código toma una fotografía cuando el sensor ultrasónico detecta un objeto a menos de 2 cm
 
-:::python
-
-import picamera
+`import picamera
 from mpi4py import MPI
 import RPi.GPIO as GPIO
 import time as time
@@ -85,6 +83,4 @@ else:
         camara.capture("test"+str(request)+".jpg")
         print ("se recibe peticion"+str (request))
         camara.close()
-GPIO.cleanup()
-
- 
+GPIO.cleanup()`
